@@ -123,7 +123,7 @@ export default function TodoList() {
     if (storedTodos) {
       setTodos(storedTodos);
     }
-  }, []);
+  }, [setTodos]);
 
   const card = (
     <>
